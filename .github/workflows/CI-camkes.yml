@@ -25,12 +25,12 @@ jobs:
     name: 'VM Partition=${{ matrix.VM_PARTITION }}'
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: rts-showcase
           submodules: recursive
       - name: Checkout-Keninian
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           submodules: recursive
           repository: sireum/kekinian
